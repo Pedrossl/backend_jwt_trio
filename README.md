@@ -43,6 +43,7 @@ PORT=3000
 
 ```bash
 npm run db:migrate
+npm run db:generate
 ```
 
 ### 4. Inicie o servidor em modo desenvolvimento
